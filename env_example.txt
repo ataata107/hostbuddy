@@ -1,0 +1,15 @@
+# OpenAI Configuration
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Square Configuration
+SQUARE_APPLICATION_ID=your_square_app_id
+SQUARE_ACCESS_TOKEN=your_square_access_token
+SQUARE_ENVIRONMENT=sandbox
+
+# PayPal Configuration
+PAYPAL_CLIENT_ID=your_paypal_client_id
+PAYPAL_CLIENT_SECRET=your_paypal_client_secret
+PAYPAL_MODE=sandbox
+
+# Chatbot Configuration
+DEFAULT_MERCHANT_TYPE=square
